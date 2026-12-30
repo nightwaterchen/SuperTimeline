@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "p1",
+    "phase": "past",
+    "label": "01.22",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-01-22",
+      "end": "2026-01-22",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p2",
+    "phase": "past",
+    "label": "02.05",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-05",
+      "end": "2026-02-05",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p3",
+    "phase": "past",
+    "label": "02.12",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-12",
+      "end": "2026-02-12",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p4",
+    "phase": "past",
+    "label": "02.27",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-27",
+      "end": "2026-02-27",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "marathon",
+    "phase": "past",
+    "label": "03—08月",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2026-03-01",
+      "end": "2026-08-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p5",
+    "phase": "past",
+    "label": "03月",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p6",
+    "phase": "past",
+    "label": "04月",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "season2",
+    "phase": "past",
+    "label": "06月",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p7",
+    "phase": "past",
+    "label": "06.02",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-02",
+      "end": "2026-06-02",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p8",
+    "phase": "past",
+    "label": "06.16",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-16",
+      "end": "2026-06-16",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p9",
+    "phase": "past",
+    "label": "06.24",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-24",
+      "end": "2026-06-24",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p10",
+    "phase": "past",
+    "label": "06.30",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-30",
+      "end": "2026-06-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p11",
+    "phase": "past",
+    "label": "08月",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p12",
+    "phase": "past",
+    "label": "03.12",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-03-12",
+      "end": "2026-03-12",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p13",
+    "phase": "past",
+    "label": "03.13",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-03-13",
+      "end": "2026-03-13",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p14",
+    "phase": "past",
+    "label": "04.17",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-04-17",
+      "end": "2026-04-17",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p15",
+    "phase": "past",
+    "label": "05.27",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-05-27",
+      "end": "2026-05-27",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p16",
+    "phase": "past",
+    "label": "07.16",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-07-16",
+      "end": "2026-07-16",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "silent",
+    "phase": "now",
+    "label": "09.24",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p17",
+    "phase": "future",
+    "label": "11.19",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-11-19",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p18",
+    "phase": "future",
+    "label": "2027",
+    "color": "coral",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p29",
+    "phase": "past",
+    "label": "01.16—03.20",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2026-01-16",
+      "end": "2026-03-20",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p19",
+    "phase": "past",
+    "label": "01.16",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-01-16",
+      "end": "2026-01-16",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p20",
+    "phase": "past",
+    "label": "01.23",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-01-23",
+      "end": "2026-01-23",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p21",
+    "phase": "past",
+    "label": "01.30",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-01-30",
+      "end": "2026-01-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p22",
+    "phase": "past",
+    "label": "02.06",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-06",
+      "end": "2026-02-06",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p23",
+    "phase": "past",
+    "label": "02.13",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-13",
+      "end": "2026-02-13",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p24",
+    "phase": "past",
+    "label": "02.20",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-20",
+      "end": "2026-02-20",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p25",
+    "phase": "past",
+    "label": "02.27",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-27",
+      "end": "2026-02-27",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p26",
+    "phase": "past",
+    "label": "03.06",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-03-06",
+      "end": "2026-03-06",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p27",
+    "phase": "past",
+    "label": "03.13",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-03-13",
+      "end": "2026-03-13",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p28",
+    "phase": "past",
+    "label": "03.20",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-03-20",
+      "end": "2026-03-20",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p30",
+    "phase": "past",
+    "label": "03月",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p31",
+    "phase": "past",
+    "label": "06.26",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-26",
+      "end": "2026-06-26",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p32",
+    "phase": "past",
+    "label": "07月",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p33",
+    "phase": "future",
+    "label": "10月",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p39",
+    "phase": "future",
+    "label": "10月",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p34",
+    "phase": "future",
+    "label": "10.03",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-10-03",
+      "end": "2026-10-03",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p35",
+    "phase": "future",
+    "label": "10.05",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-10-05",
+      "end": "2026-10-05",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p36",
+    "phase": "future",
+    "label": "10.08",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-10-08",
+      "end": "2026-10-08",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p37",
+    "phase": "future",
+    "label": "10.10",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-10-10",
+      "end": "2026-10-10",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p38",
+    "phase": "future",
+    "label": "10.12",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p40",
+    "phase": "future",
+    "label": "12月",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p41",
+    "phase": "past",
+    "label": "02月",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-02-01",
+      "end": "2026-02-28",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p42",
+    "phase": "past",
+    "label": "04月",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p47",
+    "phase": "past",
+    "label": "06月",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p43",
+    "phase": "past",
+    "label": "06.03",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-03",
+      "end": "2026-06-03",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p44",
+    "phase": "past",
+    "label": "06.12",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-12",
+      "end": "2026-06-12",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p45",
+    "phase": "past",
+    "label": "06.21",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-21",
+      "end": "2026-06-21",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p46",
+    "phase": "past",
+    "label": "06.30",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-06-30",
+      "end": "2026-06-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p48",
+    "phase": "now",
+    "label": "09.15—10.10",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-09-15",
+      "end": "2026-10-10",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "gongzuo",
+    "phase": "future",
+    "label": "11月",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p49",
+    "phase": "future",
+    "label": "12.31",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p50",
+    "phase": "plan",
+    "label": "未定",
+    "color": "yellow",
+    "below": {
+      "grains": [
+        "year",
+        "month",
+        "day"
+      ],
+      "start": null,
+      "end": null,
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p51",
+    "phase": "past",
+    "label": "03月",
+    "color": "green",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p52",
+    "phase": "past",
+    "label": "06月",
+    "color": "green",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "ulan",
+    "phase": "now",
+    "label": "09.20—27",
+    "color": "green",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-09-20",
+      "end": "2026-09-27",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p53",
+    "phase": "past",
+    "label": "09.20",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-20",
+      "end": "2026-09-20",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p54",
+    "phase": "past",
+    "label": "09.21",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-21",
+      "end": "2026-09-21",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p55",
+    "phase": "past",
+    "label": "09.22",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-22",
+      "end": "2026-09-22",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "day4",
+    "phase": "past",
+    "label": "09.23",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-23",
+      "end": "2026-09-23",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "day5",
+    "phase": "now",
+    "label": "09.24",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "sunrise",
+    "phase": "past",
+    "label": "05:30",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 330,
+      "max": 510
+    }
+  },
+  {
+    "id": "breakfast",
+    "phase": "past",
+    "label": "08:30—09:30",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 510,
+      "max": 570
+    }
+  },
+  {
+    "id": "drive",
+    "phase": "past",
+    "label": "10:00—12:00",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 600,
+      "max": 720
+    }
+  },
+  {
+    "id": "lunch",
+    "phase": "now",
+    "label": "12:40—13:40",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 760,
+      "max": 820
+    }
+  },
+  {
+    "id": "ride",
+    "phase": "future",
+    "label": "14:00—16:30",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 840,
+      "max": 990
+    }
+  },
+  {
+    "id": "p56",
+    "phase": "future",
+    "label": "14:00—14:20",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 840,
+      "max": 860
+    }
+  },
+  {
+    "id": "p57",
+    "phase": "future",
+    "label": "14:20—16:00",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 860,
+      "max": 960
+    }
+  },
+  {
+    "id": "p58",
+    "phase": "future",
+    "label": "16:00—16:30",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 960,
+      "max": 990
+    }
+  },
+  {
+    "id": "sunset",
+    "phase": "future",
+    "label": "18:07",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 1087,
+      "max": 1230
+    }
+  },
+  {
+    "id": "bonfire",
+    "phase": "future",
+    "label": "20:30—22:30",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "min": 1230,
+      "max": 1350
+    }
+  },
+  {
+    "id": "day6",
+    "phase": "future",
+    "label": "09.25",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-25",
+      "end": "2026-09-25",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p59",
+    "phase": "future",
+    "label": "09.26",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-26",
+      "end": "2026-09-26",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p60",
+    "phase": "future",
+    "label": "09.27",
+    "color": "green",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-09-27",
+      "end": "2026-09-27",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "saikung",
+    "phase": "future",
+    "label": "12月",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "maclehose",
+    "phase": "future",
+    "label": "12.19",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p61",
+    "phase": "plan",
+    "label": "未定",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p62",
+    "phase": "plan",
+    "label": "未定",
+    "color": "sky",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p63",
+    "phase": "future",
+    "label": "2027",
+    "color": "green",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p64",
+    "phase": "past",
+    "label": "01—03月",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2026-01-01",
+      "end": "2026-03-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "film",
+    "phase": "past",
+    "label": "04月",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p65",
+    "phase": "past",
+    "label": "04.06—12",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-04-06",
+      "end": "2026-04-12",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "w16",
+    "phase": "past",
+    "label": "04.13—19",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-04-13",
+      "end": "2026-04-19",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p66",
+    "phase": "past",
+    "label": "04.13",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-04-13",
+      "end": "2026-04-13",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p67",
+    "phase": "past",
+    "label": "04.15",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-04-15",
+      "end": "2026-04-15",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p68",
+    "phase": "past",
+    "label": "04.18",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-04-18",
+      "end": "2026-04-18",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p69",
+    "phase": "past",
+    "label": "04.20—26",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-04-20",
+      "end": "2026-04-26",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p70",
+    "phase": "past",
+    "label": "07.12",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-07-12",
+      "end": "2026-07-12",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p71",
+    "phase": "now",
+    "label": "06.01—12.31",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2026-06-01",
+      "end": "2026-12-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p72",
+    "phase": "future",
+    "label": "12.06",
+    "color": "pink",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p73",
+    "phase": "past",
+    "label": "01月",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-01-01",
+      "end": "2026-01-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p74",
+    "phase": "past",
+    "label": "03.10—04.30",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2026-03-10",
+      "end": "2026-04-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p75",
+    "phase": "past",
+    "label": "07.28",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-07-28",
+      "end": "2026-07-28",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p76",
+    "phase": "now",
+    "label": "09.07—10.16",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "month",
+        "day"
+      ],
+      "start": "2026-09-07",
+      "end": "2026-10-16",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p77",
+    "phase": "future",
+    "label": "11月",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p78",
+    "phase": "future",
+    "label": "12.28",
+    "color": "blue",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p79",
+    "phase": "past",
+    "label": "02.14",
+    "color": "silver",
+    "below": {
+      "grains": [
+        "time"
+      ],
+      "start": "2026-02-14",
+      "end": "2026-02-14",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p80",
+    "phase": "past",
+    "label": "05月",
+    "color": "silver",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p81",
+    "phase": "future",
+    "label": "10.01—07",
+    "color": "silver",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-10-07",
+      "min": 0,
+      "max": 1440
+    }
+  },
+  {
+    "id": "p82",
+    "phase": "future",
+    "label": "11月",
+    "color": "silver",
+    "below": {
+      "grains": [
+        "day"
+      ],
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "min": 0,
+      "max": 1440
+    }
+  }
+]

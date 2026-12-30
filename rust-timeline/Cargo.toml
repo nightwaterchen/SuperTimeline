@@ -1,0 +1,39 @@
+[package]
+name = "super-timeline-rust"
+version = "1.0.0"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+default-run = "timeline-assistant"
+
+[[bin]]
+name = "super-timeline"
+path = "src/desktop/main.rs"
+required-features = ["desktop"]
+
+[features]
+desktop = ["dep:eframe", "dep:image", "dep:rfd", "windows/Win32_UI_WindowsAndMessaging", "windows/Win32_Globalization", "windows/Win32_Graphics_Dwm", "windows/Win32_System_Threading", "windows/Win32_Foundation"]
+
+[dependencies]
+eframe = { version = "0.33", default-features = false, features = ["default_fonts", "glow"], optional = true }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"], optional = true }
+rfd = { version = "0.15", optional = true }
+uuid = { version = "1", features = ["v4"] }
+ureq = "3"
+sha2 = "0.11"
+feed-rs = "2.3"
+rmcp = { version = "3", features = ["transport-io"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "=0.62.2", features = ["Devices_Geolocation", "Foundation", "Win32_System_WinRT"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+opt-level = 2
+debug = 0

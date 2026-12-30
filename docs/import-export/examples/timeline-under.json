@@ -1,0 +1,89 @@
+{
+  "$schema": "../timeline.schema.json",
+  "format": "super-timeline/timeline",
+  "version": 1,
+  "generator": "示例",
+  "about": "示例：挂到已有大类「26 年旅游规划地」里「乌兰布统」这个事项下面，补上一天的时刻安排",
+  "plan": {
+    "title": "26 年旅游规划地"
+  },
+  "under": ["乌兰布统"],
+  "items": [
+    {
+      "title": "野鸭湖 · 达里湖",
+      "grain": "day",
+      "start": "2026-10-03",
+      "children": [
+        {
+          "title": "前往达里湖",
+          "grain": "time",
+          "start": "2026-10-03",
+          "startTime": "08:00",
+          "endTime": "10:30",
+          "notes": "自驾约 110 km"
+        },
+        {
+          "title": "湖畔午餐",
+          "grain": "time",
+          "start": "2026-10-03",
+          "startTime": "12:00",
+          "endTime": "13:00"
+        },
+        {
+          "title": "湖边骑行",
+          "grain": "time",
+          "start": "2026-10-03",
+          "startTime": "14:00",
+          "endTime": "16:30",
+          "children": [
+            {
+              "title": "租车",
+              "grain": "time",
+              "start": "2026-10-03",
+              "startTime": "14:00",
+              "endTime": "14:20"
+            },
+            {
+              "title": "环湖骑行",
+              "grain": "time",
+              "start": "2026-10-03",
+              "startTime": "14:20",
+              "endTime": "16:00",
+              "notes": "约 18 km"
+            },
+            {
+              "title": "还车",
+              "grain": "time",
+              "start": "2026-10-03",
+              "startTime": "16:00",
+              "endTime": "16:30"
+            }
+          ]
+        },
+        {
+          "title": "看日落",
+          "grain": "time",
+          "start": "2026-10-03",
+          "startTime": "17:40",
+          "notes": "日落时刻待确认",
+          "children": [
+            {
+              "title": "延时拍摄",
+              "grain": "time",
+              "start": "2026-10-03",
+              "startTime": "17:50",
+              "endTime": "19:00"
+            }
+          ]
+        },
+        {
+          "title": "篝火晚会",
+          "grain": "time",
+          "start": "2026-10-03",
+          "startTime": "20:30",
+          "endTime": "22:30"
+        }
+      ]
+    }
+  ]
+}

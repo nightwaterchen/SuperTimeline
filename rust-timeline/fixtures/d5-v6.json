@@ -1,0 +1,1910 @@
+{
+  "version": 6,
+  "schedules": [],
+  "timelines": [
+    {
+      "id": "c1",
+      "title": "临摹",
+      "category": "self",
+      "color": "coral",
+      "position": 0,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p1",
+          "title": "红头巾",
+          "grain": "day",
+          "start": "2026-01-22",
+          "end": "2026-01-22",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-135382.jpg"
+        },
+        {
+          "id": "p2",
+          "title": "舞者的队列",
+          "grain": "day",
+          "start": "2026-02-05",
+          "end": "2026-02-05",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-125104.jpg"
+        },
+        {
+          "id": "p3",
+          "title": "梧桐树下的修路人",
+          "grain": "day",
+          "start": "2026-02-12",
+          "end": "2026-02-12",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-125249.jpg"
+        },
+        {
+          "id": "p4",
+          "title": "贝尔维尤的鸽舍",
+          "grain": "day",
+          "start": "2026-02-27",
+          "end": "2026-02-27",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-115405.jpg"
+        },
+        {
+          "id": "marathon",
+          "title": "莫奈色彩课 · 睡莲",
+          "grain": "month",
+          "start": "2026-03-01",
+          "end": "2026-08-31",
+          "completed": true,
+          "notes": "观察莫奈在不同光线下如何用色，临摹一幅《睡莲》。",
+          "children": [
+            {
+              "id": "p5",
+              "title": "春日繁花",
+              "grain": "month",
+              "start": "2026-03-01",
+              "end": "2026-03-31",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-130391.jpg"
+            },
+            {
+              "id": "p6",
+              "title": "调一张色卡",
+              "grain": "month",
+              "start": "2026-04-01",
+              "end": "2026-04-30",
+              "completed": true,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "season2",
+              "title": "普尔维尔退潮",
+              "grain": "month",
+              "start": "2026-06-01",
+              "end": "2026-06-30",
+              "completed": true,
+              "notes": "比较海边与花园的光线。",
+              "children": [
+                {
+                  "id": "p7",
+                  "title": "准备小画板",
+                  "grain": "day",
+                  "start": "2026-06-02",
+                  "end": "2026-06-02",
+                  "completed": true,
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "id": "p8",
+                  "title": "昂蒂布的园丁小屋",
+                  "grain": "day",
+                  "start": "2026-06-16",
+                  "end": "2026-06-16",
+                  "completed": true,
+                  "notes": "",
+                  "children": [],
+                  "demoImage": "cma-95272.jpg"
+                },
+                {
+                  "id": "p9",
+                  "title": "补画海面的反光",
+                  "grain": "day",
+                  "start": "2026-06-24",
+                  "end": "2026-06-24",
+                  "completed": true,
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "id": "p10",
+                  "title": "对照两幅习作",
+                  "grain": "day",
+                  "start": "2026-06-30",
+                  "end": "2026-06-30",
+                  "completed": true,
+                  "notes": "",
+                  "children": []
+                }
+              ],
+              "demoImage": "cma-125234.jpg"
+            },
+            {
+              "id": "p11",
+              "title": "整理夏季习作",
+              "grain": "month",
+              "start": "2026-08-01",
+              "end": "2026-08-31",
+              "completed": true,
+              "notes": "",
+              "children": []
+            }
+          ],
+          "demoImage": "cma-136510.jpg"
+        },
+        {
+          "id": "p12",
+          "title": "佛罗伦萨远眺",
+          "grain": "day",
+          "start": "2026-03-12",
+          "end": "2026-03-12",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-136911.jpg"
+        },
+        {
+          "id": "p13",
+          "title": "汉普斯特德池塘",
+          "grain": "day",
+          "start": "2026-03-13",
+          "end": "2026-03-13",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-147017.jpg"
+        },
+        {
+          "id": "p14",
+          "title": "蓬图瓦兹的林缘",
+          "grain": "day",
+          "start": "2026-04-17",
+          "end": "2026-04-17",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-128392.jpg"
+        },
+        {
+          "id": "p15",
+          "title": "海上风暴后的清晨",
+          "grain": "day",
+          "start": "2026-05-27",
+          "end": "2026-05-27",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-106088.jpg"
+        },
+        {
+          "id": "p16",
+          "title": "比格林兄弟的赛艇",
+          "grain": "day",
+          "start": "2026-07-16",
+          "end": "2026-07-16",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-151904.jpg"
+        },
+        {
+          "id": "silent",
+          "title": "荒野暮色",
+          "grain": "day",
+          "start": "2026-09-24",
+          "end": "2026-09-24",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-141639.jpg"
+        },
+        {
+          "id": "p17",
+          "title": "圣维克多山",
+          "grain": "day",
+          "start": "2026-11-19",
+          "end": "2026-11-19",
+          "completed": false,
+          "color": "blue",
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-135185.jpg"
+        },
+        {
+          "id": "p18",
+          "title": "下一张临摹",
+          "grain": "year",
+          "start": "2027-01-01",
+          "end": "2027-12-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "ceab0397-6705-4d05-8c89-91567f082334",
+          "title": "风暴后的施龙山",
+          "grain": "month",
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-93014.jpg"
+        },
+        {
+          "id": "22adf6ae-1f98-41f4-a8b3-3b4c8f2caf33",
+          "title": "瓶中玫瑰",
+          "grain": "day",
+          "start": "2027-02-06",
+          "end": "2027-02-14",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-120286.jpg"
+        },
+        {
+          "id": "5a89aee8-d483-4530-8f86-9adcc08dbf7d",
+          "title": "晴朗的秋日",
+          "grain": "month",
+          "start": "2027-04-01",
+          "end": "2027-04-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-134072.jpg"
+        },
+        {
+          "id": "11f36fc9-719e-48f8-9105-47b3444bdb6f",
+          "title": "画家的工作室",
+          "grain": "day",
+          "start": "2027-06-12",
+          "end": "2027-06-20",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-170235.jpg"
+        },
+        {
+          "id": "87707119-5057-4486-86df-17d047aee37d",
+          "title": "缅因海岸",
+          "grain": "month",
+          "start": "2027-08-01",
+          "end": "2027-08-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-92936.jpg"
+        },
+        {
+          "id": "a0b88844-094c-4cd3-a59c-dd5ef292d492",
+          "title": "哈德逊河假日",
+          "grain": "day",
+          "start": "2027-10-01",
+          "end": "2027-10-07",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-172828.jpg"
+        },
+        {
+          "id": "650fe406-bcd2-4830-b090-7a276e52e3d7",
+          "title": "议会大厦的火光",
+          "grain": "month",
+          "start": "2027-11-01",
+          "end": "2027-11-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-122351.jpg"
+        },
+        {
+          "id": "fee518ee-b771-4a04-8758-1d18c95e01a9",
+          "title": "年度习作集",
+          "grain": "day",
+          "start": "2027-12-30",
+          "end": "2027-12-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "版画",
+      "category": "self",
+      "color": "sky",
+      "position": 1,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p29",
+          "title": "东海道 · 庄野骤雨",
+          "grain": "day",
+          "start": "2026-01-16",
+          "end": "2026-03-20",
+          "completed": true,
+          "notes": "从《庄野骤雨》开始，每周沿东海道看一幅版画。",
+          "children": [
+            {
+              "id": "p19",
+              "title": "平塚",
+              "grain": "day",
+              "start": "2026-01-16",
+              "end": "2026-01-16",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-152399.jpg"
+            },
+            {
+              "id": "p20",
+              "title": "箱根湖",
+              "grain": "day",
+              "start": "2026-01-23",
+              "end": "2026-01-23",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-120221.jpg"
+            },
+            {
+              "id": "p21",
+              "title": "沼津",
+              "grain": "day",
+              "start": "2026-01-30",
+              "end": "2026-01-30",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-152398.jpg"
+            },
+            {
+              "id": "p22",
+              "title": "原宿",
+              "grain": "day",
+              "start": "2026-02-06",
+              "end": "2026-02-06",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-152397.jpg"
+            },
+            {
+              "id": "p23",
+              "title": "蒲原夜雪",
+              "grain": "day",
+              "start": "2026-02-13",
+              "end": "2026-02-13",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-152495.jpg"
+            },
+            {
+              "id": "p24",
+              "title": "日坂夜泣石",
+              "grain": "day",
+              "start": "2026-02-20",
+              "end": "2026-02-20",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-152502.jpg"
+            },
+            {
+              "id": "p25",
+              "title": "见附的天龙川",
+              "grain": "day",
+              "start": "2026-02-27",
+              "end": "2026-02-27",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-120224.jpg"
+            },
+            {
+              "id": "p26",
+              "title": "冈崎矢作桥",
+              "grain": "day",
+              "start": "2026-03-06",
+              "end": "2026-03-06",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-97307.jpg"
+            },
+            {
+              "id": "p27",
+              "title": "四日市三重川",
+              "grain": "day",
+              "start": "2026-03-13",
+              "end": "2026-03-13",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-126087.jpg"
+            },
+            {
+              "id": "p28",
+              "title": "关宿",
+              "grain": "day",
+              "start": "2026-03-20",
+              "end": "2026-03-20",
+              "completed": true,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-111651.jpg"
+            }
+          ],
+          "demoImage": "cma-126086.jpg"
+        },
+        {
+          "id": "p30",
+          "title": "凯风快晴",
+          "grain": "month",
+          "start": "2026-03-01",
+          "end": "2026-03-31",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-111654.jpg"
+        },
+        {
+          "id": "p31",
+          "title": "木曾路小野瀑布",
+          "grain": "day",
+          "start": "2026-06-26",
+          "end": "2026-06-26",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-95381.jpg"
+        },
+        {
+          "id": "p32",
+          "title": "山下白雨",
+          "grain": "month",
+          "start": "2026-07-01",
+          "end": "2026-07-31",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-118800.jpg"
+        },
+        {
+          "id": "p33",
+          "title": "周防锦带桥",
+          "grain": "month",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-106960.jpg"
+        },
+        {
+          "id": "p39",
+          "title": "秋季版画展",
+          "grain": "month",
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "completed": false,
+          "notes": "五项准备工作",
+          "children": [
+            {
+              "id": "p34",
+              "title": "定主题",
+              "grain": "day",
+              "start": "2026-10-03",
+              "end": "2026-10-03",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p35",
+              "title": "选作品",
+              "grain": "day",
+              "start": "2026-10-05",
+              "end": "2026-10-05",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p36",
+              "title": "写导览",
+              "grain": "day",
+              "start": "2026-10-08",
+              "end": "2026-10-08",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p37",
+              "title": "试排版",
+              "grain": "day",
+              "start": "2026-10-10",
+              "end": "2026-10-10",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p38",
+              "title": "看样张",
+              "grain": "day",
+              "start": "2026-10-12",
+              "end": "2026-10-12",
+              "completed": false,
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "title": "年末特别篇",
+          "grain": "month",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "1cb5f36c-d40a-4c95-93af-5bb9e656ce37",
+          "title": "木曾路的山川",
+          "grain": "month",
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-111643.jpg"
+        },
+        {
+          "id": "329e332c-093a-474c-a1ec-ec11b0c3a447",
+          "title": "对照两版木刻",
+          "grain": "month",
+          "start": "2027-03-01",
+          "end": "2027-03-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "75189cee-146d-4b8f-8b27-15d401201664",
+          "title": "相州中原",
+          "grain": "day",
+          "start": "2027-04-04",
+          "end": "2027-04-04",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-120238.jpg"
+        },
+        {
+          "id": "eca6d307-2841-421d-8947-87277be9cfac",
+          "title": "阿波漩涡",
+          "grain": "month",
+          "start": "2027-06-01",
+          "end": "2027-06-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-111647.jpg"
+        },
+        {
+          "id": "3147b6a9-18e9-4202-8b9b-ff9060a98880",
+          "title": "甲州三岛越",
+          "grain": "month",
+          "start": "2027-07-01",
+          "end": "2027-07-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-120239.jpg"
+        },
+        {
+          "id": "d60a6628-23f2-4c6e-a33f-33c39285caf0",
+          "title": "金泽八景夜景",
+          "grain": "day",
+          "start": "2027-08-14",
+          "end": "2027-08-14",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-106962.jpg"
+        },
+        {
+          "id": "02e9dd65-9c15-4b53-8172-560f98be72a5",
+          "title": "长久保驿",
+          "grain": "month",
+          "start": "2027-10-01",
+          "end": "2027-10-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-121607.jpg"
+        },
+        {
+          "id": "55e4dc05-8cdd-40ca-8760-8e4465bc15cf",
+          "title": "雪中的庭院",
+          "grain": "month",
+          "start": "2027-12-01",
+          "end": "2027-12-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-120228.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "自然笔记",
+      "category": "self",
+      "color": "yellow",
+      "position": 2,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p41",
+          "title": "梅枝上的鸟",
+          "grain": "month",
+          "start": "2026-02-01",
+          "end": "2026-02-28",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-679352.jpg"
+        },
+        {
+          "id": "p42",
+          "title": "春柳群鸟",
+          "grain": "month",
+          "start": "2026-04-01",
+          "end": "2026-04-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-147930.jpg"
+        },
+        {
+          "id": "p47",
+          "title": "荷塘里的虫与鸟",
+          "grain": "month",
+          "start": "2026-06-01",
+          "end": "2026-06-30",
+          "completed": true,
+          "notes": "分三次观察画中细节，月底整理笔记。",
+          "children": [
+            {
+              "id": "p43",
+              "title": "看荷叶的层次",
+              "grain": "day",
+              "start": "2026-06-03",
+              "end": "2026-06-03",
+              "completed": true,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p44",
+              "title": "辨认鸟的姿态",
+              "grain": "day",
+              "start": "2026-06-12",
+              "end": "2026-06-12",
+              "completed": true,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p45",
+              "title": "放大画里的虫",
+              "grain": "day",
+              "start": "2026-06-21",
+              "end": "2026-06-21",
+              "completed": true,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "p46",
+              "title": "整理观察笔记",
+              "grain": "day",
+              "start": "2026-06-30",
+              "end": "2026-06-30",
+              "completed": true,
+              "notes": "",
+              "children": []
+            }
+          ],
+          "demoImage": "cma-152317.jpg"
+        },
+        {
+          "id": "p48",
+          "title": "鹪鹩与菊花",
+          "grain": "day",
+          "start": "2026-09-15",
+          "end": "2026-10-10",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-102611.jpg"
+        },
+        {
+          "id": "gongzuo",
+          "title": "落叶的形状",
+          "grain": "month",
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "p49",
+          "title": "年度摘录整理",
+          "grain": "day",
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "p50",
+          "title": "水草游鲤",
+          "grain": "none",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-123046.jpg"
+        },
+        {
+          "id": "7a67a335-7d21-49ac-bca3-1d99e3cbfd9b",
+          "title": "栖鸟入眠",
+          "grain": "month",
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-679353.jpg"
+        },
+        {
+          "id": "462fddaa-dcad-4971-8872-5aea8eb02036",
+          "title": "鸳鸯与花草",
+          "grain": "month",
+          "start": "2027-02-01",
+          "end": "2027-02-28",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-152492.jpg"
+        },
+        {
+          "id": "f714c363-2026-4186-bcc9-8b86af7e0eb1",
+          "title": "海棠枝上的黄鹂",
+          "grain": "month",
+          "start": "2027-03-01",
+          "end": "2027-03-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-101259.jpg"
+        },
+        {
+          "id": "55895586-0248-48d3-b152-7b3b33b52518",
+          "title": "桃枝上的鸟",
+          "grain": "month",
+          "start": "2027-04-01",
+          "end": "2027-04-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-152551.jpg"
+        },
+        {
+          "id": "547a043e-baf7-40ba-a33b-e3213a4d870b",
+          "title": "记录候鸟",
+          "grain": "month",
+          "start": "2027-05-01",
+          "end": "2027-05-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "d1530e4e-4564-46d9-9cea-74ee6005cd6a",
+          "title": "白鸢尾与紫鸢尾",
+          "grain": "month",
+          "start": "2027-06-01",
+          "end": "2027-06-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-123364.jpg"
+        },
+        {
+          "id": "d38311a0-3ebf-4717-b0c4-30c4ea86a104",
+          "title": "翠鸟与桔梗",
+          "grain": "month",
+          "start": "2027-07-01",
+          "end": "2027-07-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-101257.jpg"
+        },
+        {
+          "id": "9531ea36-4aff-4a3c-8005-16f4027d1621",
+          "title": "蜡嘴雀与铁线莲",
+          "grain": "month",
+          "start": "2027-08-01",
+          "end": "2027-08-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-101249.jpg"
+        },
+        {
+          "id": "7026beb5-fc33-4bfc-b70a-c4fea3791a32",
+          "title": "花与草",
+          "grain": "month",
+          "start": "2027-09-01",
+          "end": "2027-09-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-143751.jpg"
+        },
+        {
+          "id": "1c552e75-7d40-4f26-b192-97fb222df65d",
+          "title": "猛禽",
+          "grain": "month",
+          "start": "2027-10-01",
+          "end": "2027-10-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-166357.jpg"
+        },
+        {
+          "id": "f9490dda-656e-4aeb-bd02-0a5daf750be9",
+          "title": "游隼",
+          "grain": "month",
+          "start": "2027-11-01",
+          "end": "2027-11-30",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-140408.jpg"
+        },
+        {
+          "id": "34738802-77bc-4d14-b10f-a6a28f00ab39",
+          "title": "野兔",
+          "grain": "month",
+          "start": "2027-12-01",
+          "end": "2027-12-31",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-156533.jpg"
+        },
+        {
+          "id": "3dba45fc-fcfb-46d9-83a2-5b2d4d2b4ae4",
+          "title": "整理十二张观察卡",
+          "grain": "day",
+          "start": "2027-12-29",
+          "end": "2027-12-29",
+          "completed": false,
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "旅行计划",
+      "category": "self",
+      "color": "green",
+      "position": 3,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p51",
+          "title": "杭州 · 西湖泛舟",
+          "grain": "month",
+          "start": "2026-03-01",
+          "end": "2026-03-31",
+          "completed": true,
+          "notes": "从画里的城门寻找湖边的旧渡口。",
+          "children": [],
+          "demoImage": "cma-149415.jpg"
+        },
+        {
+          "id": "p52",
+          "title": "优胜美地 · 斯塔尔金峰",
+          "grain": "month",
+          "start": "2026-06-01",
+          "end": "2026-06-30",
+          "completed": true,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-172815.jpg"
+        },
+        {
+          "id": "ulan",
+          "title": "近江八景",
+          "grain": "day",
+          "start": "2026-09-20",
+          "end": "2026-09-27",
+          "completed": false,
+          "notes": "琵琶湖畔八日游",
+          "children": [
+            {
+              "id": "p53",
+              "title": "出发 · 京都到大津",
+              "grain": "day",
+              "start": "2026-09-20",
+              "end": "2026-09-20",
+              "completed": true,
+              "notes": "第 1 天",
+              "children": []
+            },
+            {
+              "id": "p54",
+              "title": "大津宿",
+              "grain": "day",
+              "start": "2026-09-21",
+              "end": "2026-09-21",
+              "completed": true,
+              "notes": "第 2 天",
+              "children": [],
+              "demoImage": "cma-152400.jpg"
+            },
+            {
+              "id": "p55",
+              "title": "三井寺",
+              "grain": "day",
+              "start": "2026-09-22",
+              "end": "2026-09-22",
+              "completed": true,
+              "notes": "第 3 天",
+              "children": [],
+              "demoImage": "cma-102608.jpg"
+            },
+            {
+              "id": "day4",
+              "title": "唐崎夜雨",
+              "grain": "day",
+              "start": "2026-09-23",
+              "end": "2026-09-23",
+              "completed": false,
+              "notes": "第 4 天",
+              "children": [],
+              "demoImage": "cma-152490.jpg"
+            },
+            {
+              "id": "day5",
+              "title": "濑田桥 · 琵琶湖",
+              "grain": "day",
+              "start": "2026-09-24",
+              "end": "2026-09-24",
+              "completed": false,
+              "notes": "第 5 天",
+              "children": [
+                {
+                  "id": "sunrise",
+                  "title": "琵琶湖日出",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "05:30",
+                  "completed": true,
+                  "notes": "拍摄",
+                  "children": []
+                },
+                {
+                  "id": "breakfast",
+                  "title": "早餐 · 退房",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "08:30",
+                  "endTime": "09:30",
+                  "completed": true,
+                  "notes": "生活",
+                  "children": []
+                },
+                {
+                  "id": "drive",
+                  "title": "前往濑田桥",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "10:00",
+                  "endTime": "12:00",
+                  "completed": true,
+                  "notes": "前往濑田川边",
+                  "children": []
+                },
+                {
+                  "id": "lunch",
+                  "title": "湖畔午餐",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "12:40",
+                  "endTime": "13:40",
+                  "completed": false,
+                  "notes": "生活",
+                  "children": []
+                },
+                {
+                  "id": "ride",
+                  "title": "湖边骑行",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "14:00",
+                  "endTime": "16:30",
+                  "completed": false,
+                  "notes": "活动",
+                  "children": [
+                    {
+                      "id": "p56",
+                      "title": "租车",
+                      "grain": "time",
+                      "start": "2026-09-24",
+                      "end": "2026-09-24",
+                      "startTime": "14:00",
+                      "endTime": "14:20",
+                      "completed": false,
+                      "notes": "准备",
+                      "children": []
+                    },
+                    {
+                      "id": "p57",
+                      "title": "环湖骑行",
+                      "grain": "time",
+                      "start": "2026-09-24",
+                      "end": "2026-09-24",
+                      "startTime": "14:20",
+                      "endTime": "16:00",
+                      "completed": false,
+                      "notes": "约 18 km",
+                      "children": []
+                    },
+                    {
+                      "id": "p58",
+                      "title": "还车",
+                      "grain": "time",
+                      "start": "2026-09-24",
+                      "end": "2026-09-24",
+                      "startTime": "16:00",
+                      "endTime": "16:30",
+                      "completed": false,
+                      "notes": "收尾",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sunset",
+                  "title": "濑田桥日落",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "18:07",
+                  "completed": false,
+                  "notes": "拍摄",
+                  "children": []
+                },
+                {
+                  "id": "bonfire",
+                  "title": "篝火晚会",
+                  "grain": "time",
+                  "start": "2026-09-24",
+                  "end": "2026-09-24",
+                  "startTime": "20:30",
+                  "endTime": "22:30",
+                  "completed": false,
+                  "notes": "活动",
+                  "children": []
+                }
+              ],
+              "demoImage": "cma-152494.jpg"
+            },
+            {
+              "id": "day6",
+              "title": "唐崎之松",
+              "grain": "day",
+              "start": "2026-09-25",
+              "end": "2026-09-25",
+              "completed": false,
+              "notes": "第 6 天",
+              "children": [],
+              "demoImage": "cma-97313.jpg"
+            },
+            {
+              "id": "p59",
+              "title": "返程准备",
+              "grain": "day",
+              "start": "2026-09-26",
+              "end": "2026-09-26",
+              "completed": false,
+              "notes": "第 7 天",
+              "children": []
+            },
+            {
+              "id": "p60",
+              "title": "返回京都",
+              "grain": "day",
+              "start": "2026-09-27",
+              "end": "2026-09-27",
+              "completed": false,
+              "notes": "第 8 天",
+              "children": []
+            }
+          ],
+          "demoImage": "cma-151342.jpg"
+        },
+        {
+          "id": "saikung",
+          "title": "水城威尼斯",
+          "grain": "month",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "completed": false,
+          "color": "sky",
+          "notes": "沿着画里的街道和运河散步。",
+          "children": [
+            {
+              "id": "maclehose",
+              "title": "圣马可广场",
+              "grain": "day",
+              "start": "2026-12-19",
+              "end": "2026-12-19",
+              "completed": false,
+              "notes": "徒步",
+              "children": [],
+              "demoImage": "cma-137224.jpg"
+            },
+            {
+              "id": "p61",
+              "title": "运河泛舟",
+              "grain": "none",
+              "completed": false,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-438886.jpg"
+            },
+            {
+              "id": "p62",
+              "title": "海鲜小馆",
+              "grain": "none",
+              "completed": false,
+              "notes": "",
+              "children": []
+            }
+          ],
+          "demoImage": "cma-127250.jpg"
+        },
+        {
+          "id": "p63",
+          "title": "继续规划",
+          "grain": "year",
+          "start": "2027-01-01",
+          "end": "2027-12-31",
+          "completed": false,
+          "notes": "新目的地",
+          "children": []
+        },
+        {
+          "id": "26a849cc-f63f-47ad-af47-4e580e68043a",
+          "title": "京都 · 祇园雪景",
+          "grain": "day",
+          "start": "2027-01-15",
+          "end": "2027-01-18",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-106961.jpg"
+        },
+        {
+          "id": "88eb22a8-2ec9-4c32-a575-206de52c1d63",
+          "title": "南京 · 秦淮河畔",
+          "grain": "day",
+          "start": "2027-03-19",
+          "end": "2027-03-22",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-142579.jpg"
+        },
+        {
+          "id": "ad201bd7-a92e-4250-bc0c-5416ac6abbfc",
+          "title": "巴黎 · 圣母院",
+          "grain": "day",
+          "start": "2027-05-14",
+          "end": "2027-05-16",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-156101.jpg"
+        },
+        {
+          "id": "32998cdb-11f8-40ba-8936-b352a97ca4b3",
+          "title": "东京桥畔漫步",
+          "grain": "day",
+          "start": "2027-07-18",
+          "end": "2027-07-24",
+          "completed": false,
+          "notes": "",
+          "children": [
+            {
+              "id": "9c3070a5-cf74-4939-a2cb-aba3fe81f714",
+              "title": "抵达东京",
+              "grain": "day",
+              "start": "2027-07-18",
+              "end": "2027-07-18",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "e960a4f8-e6e2-43a4-97e1-0e86b3850bb7",
+              "title": "目黑太鼓桥",
+              "grain": "day",
+              "start": "2027-07-19",
+              "end": "2027-07-19",
+              "completed": false,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-106968.jpg"
+            },
+            {
+              "id": "73ff1a32-deba-46c6-abb3-49142310a7df",
+              "title": "隅田川 · 河畔漫游",
+              "grain": "day",
+              "start": "2027-07-20",
+              "end": "2027-07-20",
+              "completed": false,
+              "notes": "",
+              "children": [
+                {
+                  "id": "366c3c80-e545-425a-be37-a6aa0446d530",
+                  "title": "走过新大桥",
+                  "grain": "time",
+                  "start": "2027-07-20",
+                  "end": "2027-07-20",
+                  "startTime": "07:00",
+                  "endTime": "08:00",
+                  "completed": false,
+                  "notes": "",
+                  "children": [],
+                  "demoImage": "cma-103244.jpg"
+                },
+                {
+                  "id": "ddaf7ebf-5a58-4c56-80ae-4b3a3df0b17c",
+                  "title": "速写《隅田川夜捕》",
+                  "grain": "time",
+                  "start": "2027-07-20",
+                  "end": "2027-07-20",
+                  "startTime": "09:00",
+                  "endTime": "11:30",
+                  "completed": false,
+                  "notes": "",
+                  "children": [],
+                  "demoImage": "cma-95356.jpg"
+                },
+                {
+                  "id": "2b64a769-fce1-4d73-80cf-c5141a8d5d19",
+                  "title": "寻找两国桥烟花机位",
+                  "grain": "time",
+                  "start": "2027-07-20",
+                  "end": "2027-07-20",
+                  "startTime": "17:00",
+                  "endTime": "18:30",
+                  "completed": false,
+                  "notes": "",
+                  "children": [],
+                  "demoImage": "cma-120225.jpg"
+                }
+              ],
+              "demoImage": "cma-152434.jpg"
+            },
+            {
+              "id": "70a0d6f7-39a6-4039-861f-aa816482e564",
+              "title": "待乳山",
+              "grain": "day",
+              "start": "2027-07-21",
+              "end": "2027-07-21",
+              "completed": false,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-102609.jpg"
+            },
+            {
+              "id": "912f4ef9-5b66-4c35-a395-8041deb11f29",
+              "title": "洲崎 · 赶海",
+              "grain": "day",
+              "start": "2027-07-22",
+              "end": "2027-07-22",
+              "completed": false,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-152493.jpg"
+            },
+            {
+              "id": "02313a0d-b4e4-4640-b43c-24782b53989b",
+              "title": "高轮赏月",
+              "grain": "day",
+              "start": "2027-07-23",
+              "end": "2027-07-23",
+              "completed": false,
+              "notes": "",
+              "children": [],
+              "demoImage": "cma-111652.jpg"
+            },
+            {
+              "id": "970a548e-04b5-44d9-b825-1783eb472546",
+              "title": "东京 · 返程",
+              "grain": "day",
+              "start": "2027-07-24",
+              "end": "2027-07-24",
+              "completed": false,
+              "notes": "",
+              "children": []
+            }
+          ],
+          "demoImage": "cma-156858.jpg"
+        },
+        {
+          "id": "e0f30b91-a686-433f-9cb2-8e0604bcd7b0",
+          "title": "静冈 · 三保松原",
+          "grain": "day",
+          "start": "2027-09-17",
+          "end": "2027-09-21",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-152497.jpg"
+        },
+        {
+          "id": "802a0099-cb15-477a-81e9-d199e035b704",
+          "title": "下诹访散步",
+          "grain": "day",
+          "start": "2027-11-12",
+          "end": "2027-11-15",
+          "completed": false,
+          "notes": "",
+          "children": [],
+          "demoImage": "cma-152501.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "兴趣爱好",
+      "category": "self",
+      "color": "pink",
+      "position": 4,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p64",
+          "title": "木工基础",
+          "grain": "month",
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "completed": true,
+          "notes": "课程",
+          "children": []
+        },
+        {
+          "id": "film",
+          "title": "胶片摄影",
+          "grain": "month",
+          "start": "2026-04-01",
+          "end": "2026-04-30",
+          "completed": true,
+          "notes": "按周 · 3 周",
+          "children": [
+            {
+              "id": "p65",
+              "title": "选机与试卷",
+              "grain": "day",
+              "start": "2026-04-06",
+              "end": "2026-04-12",
+              "viaWeek": true,
+              "completed": true,
+              "notes": "准备",
+              "children": []
+            },
+            {
+              "id": "w16",
+              "title": "第一卷 · 街头",
+              "grain": "day",
+              "start": "2026-04-13",
+              "end": "2026-04-19",
+              "viaWeek": true,
+              "completed": true,
+              "notes": "拍摄 · 按日",
+              "children": [
+                {
+                  "id": "p66",
+                  "title": "老城区",
+                  "grain": "day",
+                  "start": "2026-04-13",
+                  "end": "2026-04-13",
+                  "completed": true,
+                  "notes": "拍摄",
+                  "children": []
+                },
+                {
+                  "id": "p67",
+                  "title": "江边黄昏",
+                  "grain": "day",
+                  "start": "2026-04-15",
+                  "end": "2026-04-15",
+                  "completed": true,
+                  "notes": "拍摄",
+                  "children": []
+                },
+                {
+                  "id": "p68",
+                  "title": "送冲扫",
+                  "grain": "day",
+                  "start": "2026-04-18",
+                  "end": "2026-04-18",
+                  "completed": true,
+                  "notes": "后期",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "p69",
+              "title": "冲扫与挑片",
+              "grain": "day",
+              "start": "2026-04-20",
+              "end": "2026-04-26",
+              "viaWeek": true,
+              "completed": true,
+              "notes": "后期",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "p70",
+          "title": "游泳 · 深水证",
+          "grain": "day",
+          "start": "2026-07-12",
+          "end": "2026-07-12",
+          "completed": true,
+          "notes": "考证",
+          "children": []
+        },
+        {
+          "id": "p71",
+          "title": "城市速写",
+          "grain": "day",
+          "start": "2026-06-01",
+          "end": "2026-12-31",
+          "completed": false,
+          "notes": "24 张计划",
+          "children": []
+        },
+        {
+          "id": "p72",
+          "title": "日语 N3 考试",
+          "grain": "day",
+          "start": "2026-12-06",
+          "end": "2026-12-06",
+          "completed": false,
+          "notes": "语言",
+          "children": []
+        },
+        {
+          "id": "72cc842a-80a3-4b18-baae-3ae34710cfba",
+          "title": "暗房冲印",
+          "grain": "month",
+          "start": "2027-01-01",
+          "end": "2027-02-28",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "b84623b4-0d45-48a0-a200-56d6a68bca01",
+          "title": "木工 · 做一只书架",
+          "grain": "month",
+          "start": "2027-03-01",
+          "end": "2027-04-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "2594974e-222f-4b91-98a2-b4b207f4696b",
+          "title": "自由泳换气",
+          "grain": "month",
+          "start": "2027-05-01",
+          "end": "2027-06-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "99d2035d-a2e7-4f61-af63-68f08532ecc4",
+          "title": "星空摄影",
+          "grain": "month",
+          "start": "2027-07-01",
+          "end": "2027-08-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "60f6aa15-bec7-44a7-966a-e08874f46cdc",
+          "title": "水彩写生",
+          "grain": "month",
+          "start": "2027-09-01",
+          "end": "2027-10-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "0efe9a7f-16c7-420d-9575-bdfb200a8151",
+          "title": "手工装帧",
+          "grain": "month",
+          "start": "2027-11-01",
+          "end": "2027-12-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "工作项目",
+      "category": "self",
+      "color": "blue",
+      "position": 5,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p73",
+          "title": "年度 OKR 复盘",
+          "grain": "month",
+          "start": "2026-01-01",
+          "end": "2026-01-31",
+          "completed": true,
+          "notes": "工作",
+          "children": []
+        },
+        {
+          "id": "p74",
+          "title": "官网改版",
+          "grain": "day",
+          "start": "2026-03-10",
+          "end": "2026-04-30",
+          "completed": true,
+          "notes": "项目 · 7 周",
+          "children": []
+        },
+        {
+          "id": "p75",
+          "title": "Q3 版本发布",
+          "grain": "day",
+          "start": "2026-07-28",
+          "end": "2026-07-28",
+          "completed": true,
+          "notes": "里程碑",
+          "children": []
+        },
+        {
+          "id": "p76",
+          "title": "秋季招聘",
+          "grain": "day",
+          "start": "2026-09-07",
+          "end": "2026-10-16",
+          "completed": false,
+          "notes": "进行中",
+          "children": []
+        },
+        {
+          "id": "p77",
+          "title": "双十一活动",
+          "grain": "month",
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "completed": false,
+          "notes": "运营",
+          "children": []
+        },
+        {
+          "id": "p78",
+          "title": "年终总结",
+          "grain": "day",
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "completed": false,
+          "notes": "工作",
+          "children": []
+        },
+        {
+          "id": "444a4887-0c21-4774-ae5d-03617a3d907a",
+          "title": "春季版本调研",
+          "grain": "month",
+          "start": "2027-01-01",
+          "end": "2027-02-28",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "97ab3149-de3f-4057-9567-d2d33b9ef7c2",
+          "title": "编辑器原型",
+          "grain": "month",
+          "start": "2027-03-01",
+          "end": "2027-04-30",
+          "completed": false,
+          "notes": "",
+          "children": [
+            {
+              "id": "27d5b760-e2cd-45ca-8cd5-babee2bdcada",
+              "title": "访谈剪辑师",
+              "grain": "day",
+              "start": "2027-03-09",
+              "end": "2027-03-12",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "e0528460-35b8-4449-9090-62442a7ce0fd",
+              "title": "搭建交互原型",
+              "grain": "day",
+              "start": "2027-03-24",
+              "end": "2027-03-30",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "19fddffd-9975-4f0b-a16d-012807e1a4eb",
+              "title": "第一轮试用",
+              "grain": "day",
+              "start": "2027-04-12",
+              "end": "2027-04-16",
+              "completed": false,
+              "notes": "",
+              "children": []
+            },
+            {
+              "id": "d8cb9289-c9fd-4370-a597-a30dc9b65184",
+              "title": "整理试用反馈",
+              "grain": "day",
+              "start": "2027-04-26",
+              "end": "2027-04-26",
+              "completed": false,
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "2b75cf74-4016-429b-aee9-90c72b29c9f5",
+          "title": "桌面版内测",
+          "grain": "month",
+          "start": "2027-05-01",
+          "end": "2027-06-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "f9549083-fc5b-45a6-9b66-69a81f535985",
+          "title": "夏季版本发布",
+          "grain": "day",
+          "start": "2027-07-08",
+          "end": "2027-07-08",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "2b1c8a37-3bc5-44d9-aa29-a18dce765483",
+          "title": "无障碍改进",
+          "grain": "month",
+          "start": "2027-08-01",
+          "end": "2027-09-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "af3b8a85-e77b-4aa4-91a7-200fd9ab2a29",
+          "title": "素材库改版",
+          "grain": "month",
+          "start": "2027-10-01",
+          "end": "2027-11-30",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "3a3f30ea-d0d5-41cf-b66a-3563d56f7169",
+          "title": "年度复盘与归档",
+          "grain": "day",
+          "start": "2027-12-20",
+          "end": "2027-12-24",
+          "completed": false,
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "家庭与生活",
+      "category": "self",
+      "color": "silver",
+      "position": 6,
+      "description": "",
+      "tasks": [
+        {
+          "id": "p79",
+          "title": "搬家",
+          "grain": "day",
+          "start": "2026-02-14",
+          "end": "2026-02-14",
+          "completed": true,
+          "notes": "生活",
+          "children": []
+        },
+        {
+          "id": "p80",
+          "title": "爸妈体检",
+          "grain": "month",
+          "start": "2026-05-01",
+          "end": "2026-05-31",
+          "completed": true,
+          "notes": "家庭",
+          "children": []
+        },
+        {
+          "id": "p81",
+          "title": "国庆回家",
+          "grain": "day",
+          "start": "2026-10-01",
+          "end": "2026-10-07",
+          "completed": false,
+          "notes": "家庭 · 7 天",
+          "children": []
+        },
+        {
+          "id": "p82",
+          "title": "阳台改造",
+          "grain": "month",
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "completed": false,
+          "notes": "生活",
+          "children": []
+        },
+        {
+          "id": "5b2089b1-f4a9-4246-83dd-37caedea5a0b",
+          "title": "整理家庭相册",
+          "grain": "day",
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "b2cf0890-e239-4c07-8845-aceb0c88ec61",
+          "title": "春节团聚",
+          "grain": "day",
+          "start": "2027-02-05",
+          "end": "2027-02-10",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "ecd4ff9a-9ac8-4f79-a800-712ab3e2a7f9",
+          "title": "阳台播种",
+          "grain": "day",
+          "start": "2027-04-10",
+          "end": "2027-04-10",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "cd96b9c1-fdd5-47fb-a33a-2350aa45f647",
+          "title": "全家体检",
+          "grain": "day",
+          "start": "2027-05-22",
+          "end": "2027-05-22",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "22e201a9-9632-4f48-82f5-5ee58fb5dd07",
+          "title": "厨房收纳",
+          "grain": "day",
+          "start": "2027-06-19",
+          "end": "2027-06-20",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "728e264c-5e60-4c82-89a7-063fe5bd655a",
+          "title": "家庭露营",
+          "grain": "day",
+          "start": "2027-08-28",
+          "end": "2027-08-28",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "6143ffc4-74fd-44b0-b68a-0504df2ebb73",
+          "title": "旧家具翻新",
+          "grain": "day",
+          "start": "2027-10-16",
+          "end": "2027-10-17",
+          "completed": false,
+          "notes": "",
+          "children": []
+        },
+        {
+          "id": "2ab2d127-ff53-4c38-8ac5-de1b71622299",
+          "title": "跨年家宴",
+          "grain": "day",
+          "start": "2027-12-31",
+          "end": "2027-12-31",
+          "completed": false,
+          "notes": "",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "timelineImports": [],
+  "fixedItems": []
+}

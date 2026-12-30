@@ -1,0 +1,579 @@
+{
+  "annual": [
+    "p71",
+    "p72",
+    "p74",
+    "p76"
+  ],
+  "plan": "c6",
+  "week": {
+    "id": "wk40",
+    "title": "招聘收尾",
+    "grain": "day",
+    "start": "2026-09-28",
+    "end": "2026-10-04",
+    "completed": false,
+    "notes": "以周为粒度 · 按天规划（设计稿样例）",
+    "children": [
+      {
+        "id": "wk40-1",
+        "title": "整理面评",
+        "grain": "day",
+        "start": "2026-09-28",
+        "end": "2026-09-28",
+        "completed": false,
+        "notes": "",
+        "children": []
+      },
+      {
+        "id": "wk40-2",
+        "title": "终面",
+        "grain": "day",
+        "start": "2026-09-29",
+        "end": "2026-09-29",
+        "completed": false,
+        "notes": "",
+        "children": []
+      },
+      {
+        "id": "wk40-3",
+        "title": "发录用通知",
+        "grain": "day",
+        "start": "2026-09-30",
+        "end": "2026-09-30",
+        "completed": false,
+        "notes": "",
+        "children": []
+      }
+    ],
+    "viaWeek": true
+  },
+  "schedules": [
+    {
+      "id": "sleep-main",
+      "title": "睡眠",
+      "start": "2026-09-01T22:30:00",
+      "end": "2026-09-02T07:00:00",
+      "category": "rest",
+      "sleep": true,
+      "repeats": true,
+      "span": "day",
+      "recurrenceStart": "2026-09-01T00:00:00",
+      "excludedDates": [
+        "2026-09-23",
+        "2026-09-24"
+      ]
+    },
+    {
+      "id": "demo-schedule-0",
+      "title": "本周工作安排",
+      "start": "2026-09-21T09:00:00",
+      "end": "2026-09-21T11:00:00",
+      "category": "social"
+    },
+    {
+      "id": "demo-schedule-1",
+      "title": "阅读笔记",
+      "start": "2026-09-22T10:30:00",
+      "end": "2026-09-22T12:00:00",
+      "category": "self"
+    },
+    {
+      "id": "demo-schedule-2",
+      "title": "午餐与休息",
+      "start": "2026-09-22T11:15:00",
+      "end": "2026-09-22T12:45:00",
+      "category": "rest"
+    },
+    {
+      "id": "demo-schedule-3",
+      "title": "项目讨论",
+      "start": "2026-09-23T08:30:00",
+      "end": "2026-09-23T10:00:00",
+      "category": "social"
+    },
+    {
+      "id": "demo-schedule-4",
+      "title": "晨间阅读",
+      "start": "2026-09-24T08:00:00",
+      "end": "2026-09-24T09:00:00",
+      "category": "self",
+      "repeats": true,
+      "span": "week",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "recurrenceStart": "2026-09-01T00:00:00",
+      "completedDates": [
+        "2026-09-24"
+      ]
+    },
+    {
+      "id": "demo-schedule-5",
+      "title": "午餐和散步",
+      "start": "2026-09-24T11:30:00",
+      "end": "2026-09-24T13:15:00",
+      "category": "rest"
+    },
+    {
+      "id": "demo-schedule-6",
+      "title": "整理时间线素材",
+      "start": "2026-09-24T12:30:00",
+      "end": "2026-09-24T14:30:00",
+      "category": "self"
+    },
+    {
+      "id": "demo-schedule-7",
+      "title": "项目沟通",
+      "start": "2026-09-24T15:30:00",
+      "end": "2026-09-24T17:00:00",
+      "category": "social"
+    },
+    {
+      "id": "demo-schedule-8",
+      "title": "跨午夜阅读",
+      "start": "2026-09-24T22:30:00",
+      "end": "2026-09-25T01:30:00",
+      "category": "self"
+    },
+    {
+      "id": "extra-sleep-before",
+      "title": "睡眠",
+      "start": "2026-09-23T23:30:00",
+      "end": "2026-09-24T05:10:00",
+      "category": "rest",
+      "sleep": true,
+      "completed": true
+    },
+    {
+      "id": "extra-nap",
+      "title": "车上小睡",
+      "start": "2026-09-24T10:40:00",
+      "end": "2026-09-24T11:10:00",
+      "category": "rest",
+      "sleep": true,
+      "completed": true
+    },
+    {
+      "id": "extra-guide",
+      "title": "和向导确认明日路线",
+      "start": "2026-09-24T17:30:00",
+      "end": "2026-09-24T17:50:00",
+      "category": "social"
+    },
+    {
+      "id": "extra-family",
+      "title": "家庭视频",
+      "start": "2026-09-24T19:30:00",
+      "end": "2026-09-24T20:00:00",
+      "category": "social",
+      "repeats": true,
+      "span": "week",
+      "weekdays": [
+        4
+      ],
+      "recurrenceStart": "2026-09-03T00:00:00"
+    },
+    {
+      "id": "extra-sleep",
+      "title": "睡眠",
+      "start": "2026-09-25T01:30:00",
+      "end": "2026-09-25T07:00:00",
+      "category": "rest",
+      "sleep": true
+    },
+    {
+      "id": "w-sync",
+      "title": "远程周会",
+      "start": "2026-09-21T14:00:00",
+      "end": "2026-09-21T15:30:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "w-lunch-21",
+      "title": "午饭",
+      "start": "2026-09-21T12:00:00",
+      "end": "2026-09-21T13:00:00",
+      "category": "rest",
+      "completed": true
+    },
+    {
+      "id": "w-write",
+      "title": "写游记",
+      "start": "2026-09-21T20:00:00",
+      "end": "2026-09-21T21:30:00",
+      "category": "self",
+      "repeats": true,
+      "span": "week",
+      "weekdays": [
+        1,
+        3,
+        6
+      ],
+      "recurrenceStart": "2026-09-21T00:00:00",
+      "completedDates": [
+        "2026-09-21"
+      ]
+    },
+    {
+      "id": "w-gym",
+      "title": "拉伸",
+      "start": "2026-09-22T18:30:00",
+      "end": "2026-09-22T19:30:00",
+      "category": "rest",
+      "completed": true
+    },
+    {
+      "id": "w-call",
+      "title": "和编辑对稿",
+      "start": "2026-09-22T15:00:00",
+      "end": "2026-09-22T16:00:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "w-photo",
+      "title": "整理照片",
+      "start": "2026-09-23T21:00:00",
+      "end": "2026-09-23T22:30:00",
+      "category": "self",
+      "completed": true
+    },
+    {
+      "id": "w-report",
+      "title": "交周报",
+      "start": "2026-09-25T16:00:00",
+      "end": "2026-09-25T16:30:00",
+      "category": "social"
+    },
+    {
+      "id": "w-ride",
+      "title": "骑马（向导带队）",
+      "start": "2026-09-25T09:00:00",
+      "end": "2026-09-25T12:00:00",
+      "category": "rest"
+    },
+    {
+      "id": "w-pack",
+      "title": "收拾行李",
+      "start": "2026-09-26T15:00:00",
+      "end": "2026-09-26T17:00:00",
+      "category": "rest"
+    },
+    {
+      "id": "w-dinner",
+      "title": "和朋友聚餐",
+      "start": "2026-09-26T18:30:00",
+      "end": "2026-09-26T20:30:00",
+      "category": "social"
+    },
+    {
+      "id": "w-train",
+      "title": "返京高铁",
+      "start": "2026-09-27T10:00:00",
+      "end": "2026-09-27T15:00:00",
+      "category": "rest"
+    },
+    {
+      "id": "w-plan",
+      "title": "排下周",
+      "start": "2026-09-27T20:30:00",
+      "end": "2026-09-27T21:30:00",
+      "category": "self"
+    },
+    {
+      "id": "m-dentist",
+      "title": "牙医复查",
+      "start": "2026-09-02T10:00:00",
+      "end": "2026-09-02T11:00:00",
+      "category": "rest",
+      "completed": true
+    },
+    {
+      "id": "m-shelf",
+      "title": "装书架",
+      "start": "2026-09-05T14:00:00",
+      "end": "2026-09-05T17:00:00",
+      "category": "self",
+      "completed": true
+    },
+    {
+      "id": "m-talk",
+      "title": "校园宣讲会",
+      "start": "2026-09-08T15:00:00",
+      "end": "2026-09-08T17:30:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "m-teacher",
+      "title": "看望高中老师",
+      "start": "2026-09-10T18:30:00",
+      "end": "2026-09-10T21:00:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "m-review",
+      "title": "季度复盘",
+      "start": "2026-09-11T14:00:00",
+      "end": "2026-09-11T16:00:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "m-check",
+      "title": "年度体检",
+      "start": "2026-09-14T08:00:00",
+      "end": "2026-09-14T11:00:00",
+      "category": "rest",
+      "completed": true
+    },
+    {
+      "id": "m-iv1",
+      "title": "面试 · 前端",
+      "start": "2026-09-16T10:00:00",
+      "end": "2026-09-16T11:00:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "m-iv2",
+      "title": "面试 · 设计",
+      "start": "2026-09-16T15:00:00",
+      "end": "2026-09-16T16:00:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "m-team",
+      "title": "部门聚餐",
+      "start": "2026-09-18T18:30:00",
+      "end": "2026-09-18T21:00:00",
+      "category": "social",
+      "completed": true
+    },
+    {
+      "id": "m-sketch",
+      "title": "公园写生",
+      "start": "2026-09-19T09:00:00",
+      "end": "2026-09-19T12:00:00",
+      "category": "self",
+      "completed": true
+    },
+    {
+      "id": "m-wash",
+      "title": "洗照片",
+      "start": "2026-09-28T20:00:00",
+      "end": "2026-09-28T21:00:00",
+      "category": "self"
+    },
+    {
+      "id": "m-offer",
+      "title": "录用评审",
+      "start": "2026-09-29T16:00:00",
+      "end": "2026-09-29T17:30:00",
+      "category": "social"
+    },
+    {
+      "id": "m-film",
+      "title": "看电影",
+      "start": "2026-09-30T19:30:00",
+      "end": "2026-09-30T21:50:00",
+      "category": "rest"
+    },
+    {
+      "id": "monthly-review",
+      "title": "月度复盘",
+      "start": "2026-09-26T00:00:00",
+      "end": "2026-09-27T00:00:00",
+      "category": "self",
+      "allDay": true,
+      "repeats": true,
+      "span": "month",
+      "weekdays": [
+        6
+      ],
+      "monthWeeks": [
+        4
+      ],
+      "recurrenceStart": "2026-09-26T00:00:00"
+    },
+    {
+      "id": "y-bday",
+      "title": "妈妈生日",
+      "start": "2026-03-18T00:00:00",
+      "end": "2026-03-19T00:00:00",
+      "category": "social",
+      "allDay": true,
+      "repeats": true,
+      "span": "year",
+      "months": [
+        3
+      ],
+      "recurrenceStart": "2026-03-18T00:00:00"
+    },
+    {
+      "id": "y-review",
+      "title": "整理年度照片",
+      "start": "2026-12-28T00:00:00",
+      "end": "2026-12-29T00:00:00",
+      "category": "self",
+      "allDay": true,
+      "repeats": true,
+      "span": "year",
+      "months": [
+        12
+      ],
+      "recurrenceStart": "2026-12-28T00:00:00"
+    },
+    {
+      "id": "m-plan",
+      "title": "国庆安排定稿",
+      "start": "2026-09-28T00:00:00",
+      "end": "2026-09-29T00:00:00",
+      "category": "social",
+      "allDay": true
+    },
+    {
+      "id": "m-oct1",
+      "title": "回家吃饭",
+      "start": "2026-10-03T10:00:00",
+      "end": "2026-10-03T18:00:00",
+      "category": "social"
+    },
+    {
+      "id": "w-pend-photo",
+      "title": "整理相册",
+      "start": "2026-09-21T00:00:00",
+      "end": "2026-09-28T00:00:00",
+      "category": "self",
+      "categoryId": "self",
+      "pending": true
+    },
+    {
+      "id": "w-pend-dentist",
+      "title": "约牙医",
+      "start": "2026-09-21T00:00:00",
+      "end": "2026-09-28T00:00:00",
+      "category": "social",
+      "categoryId": "social",
+      "pending": true
+    },
+    {
+      "id": "w-pend-nap",
+      "title": "补一次觉",
+      "start": "2026-09-21T00:00:00",
+      "end": "2026-09-28T00:00:00",
+      "category": "rest",
+      "categoryId": "rest",
+      "pending": true
+    },
+    {
+      "id": "m-pend-wardrobe",
+      "title": "换季收纳",
+      "start": "2026-09-01T00:00:00",
+      "end": "2026-10-01T00:00:00",
+      "category": "self",
+      "categoryId": "self",
+      "pending": true
+    },
+    {
+      "id": "m-pend-dinner",
+      "title": "请老同学吃饭",
+      "start": "2026-09-01T00:00:00",
+      "end": "2026-10-01T00:00:00",
+      "category": "social",
+      "categoryId": "social",
+      "pending": true
+    }
+  ],
+  "fixedItems": [
+    {
+      "id": "b-cloud",
+      "name": "云盘",
+      "dueDay": 1,
+      "amountFen": 2100,
+      "reminderDays": 2,
+      "paidMonths": [
+        "2026-08",
+        "2026-09"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "b-card",
+      "name": "信用卡还款",
+      "dueDay": 9,
+      "amountFen": 326840,
+      "reminderDays": 3,
+      "paidMonths": [
+        "2026-08",
+        "2026-09"
+      ],
+      "notes": "招行"
+    },
+    {
+      "id": "b-phone",
+      "name": "手机话费",
+      "dueDay": 12,
+      "amountFen": 5800,
+      "reminderDays": 2,
+      "paidMonths": [
+        "2026-08",
+        "2026-09"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "b-video",
+      "name": "视频会员",
+      "dueDay": 18,
+      "amountFen": 2500,
+      "reminderDays": 2,
+      "paidMonths": [
+        "2026-08",
+        "2026-09"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "b-net",
+      "name": "宽带",
+      "dueDay": 25,
+      "amountFen": 8900,
+      "reminderDays": 2,
+      "paidMonths": [
+        "2026-08"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "b-gym",
+      "name": "健身房月卡",
+      "dueDay": 28,
+      "amountFen": 29900,
+      "reminderDays": 2,
+      "paidMonths": [
+        "2026-08"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "b-rent",
+      "name": "房租",
+      "dueDay": 30,
+      "amountFen": 240000,
+      "reminderDays": 7,
+      "paidMonths": [
+        "2026-08"
+      ],
+      "notes": "转给房东"
+    }
+  ]
+}

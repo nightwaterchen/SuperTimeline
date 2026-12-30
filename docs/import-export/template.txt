@@ -1,0 +1,14 @@
+# Schedule: Title | Start | End | Category | Repeat | RepeatUntil | Notes | Background
+# Timeline: PlanTitle | Category | Description | Background
+# Task: PlanTitle | TaskTitle | Kind | Start | End | Progress | Notes | Background
+
+[Schedule]
+Morning run | 2026-08-03 07:00 | 2026-08-03 08:00 | self | daily | | Park south gate | mist
+Weekly meeting | 2026-08-03 09:30 | 2026-08-03 10:30 | social | weekly | 2026-12-31 | Meeting room |
+
+[Timeline]
+Five-Year Growth Plan | self | Long-term study and life plan | workspace.jpg
+
+[Tasks]
+Five-Year Growth Plan | Finish bachelor courses | period | 2026-09-01 | 2029-06-30 | 0.35 | Update every semester | books.jpg
+Five-Year Growth Plan | Thesis defense | milestone | 2029-06-30 | | 0 | |

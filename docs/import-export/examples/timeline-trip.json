@@ -1,0 +1,163 @@
+{
+  "$schema": "../timeline.schema.json",
+  "format": "super-timeline/timeline",
+  "version": 1,
+  "generator": "示例",
+  "about": "示例：新建大类，把一次出行按 日期段 → 单日 → 时刻 拆开；另有一组不设时间的行前准备",
+  "sources": [
+    "示例文件，没有真实来源；实际生成时在这里列出查到信息的网址或出处"
+  ],
+  "plan": {
+    "title": "27 年出行",
+    "category": "rest",
+    "color": "sky"
+  },
+  "items": [
+    {
+      "title": "行前准备",
+      "grain": "none",
+      "notes": "不设时间的规划项",
+      "children": [
+        {
+          "title": "订酒店",
+          "grain": "month",
+          "start": "2027-01",
+          "notes": "四条河原町附近"
+        },
+        {
+          "title": "办好签证",
+          "grain": "day",
+          "start": "2027-02-20",
+          "notes": "办理周期待确认"
+        },
+        {
+          "title": "换汇",
+          "grain": "none"
+        }
+      ]
+    },
+    {
+      "title": "京都五日",
+      "grain": "day",
+      "start": "2027-04-03",
+      "end": "2027-04-07",
+      "notes": "樱花季",
+      "children": [
+        {
+          "title": "出发与入住",
+          "grain": "day",
+          "start": "2027-04-03",
+          "children": [
+            {
+              "title": "航班 上海—大阪",
+              "grain": "time",
+              "start": "2027-04-03",
+              "startTime": "08:40",
+              "endTime": "11:50",
+              "notes": "航班号待确认"
+            },
+            {
+              "title": "机场到京都",
+              "grain": "time",
+              "start": "2027-04-03",
+              "startTime": "13:00",
+              "endTime": "14:30",
+              "notes": "约 90 分钟"
+            },
+            {
+              "title": "入住",
+              "grain": "time",
+              "start": "2027-04-03",
+              "startTime": "15:00"
+            }
+          ]
+        },
+        {
+          "title": "东山一日",
+          "grain": "day",
+          "start": "2027-04-04",
+          "children": [
+            {
+              "title": "清水寺",
+              "grain": "time",
+              "start": "2027-04-04",
+              "startTime": "08:00",
+              "endTime": "10:00",
+              "notes": "早去避开人流"
+            },
+            {
+              "title": "二年坂 · 三年坂",
+              "grain": "time",
+              "start": "2027-04-04",
+              "startTime": "10:00",
+              "endTime": "12:00"
+            },
+            {
+              "title": "哲学之道赏樱",
+              "grain": "time",
+              "start": "2027-04-04",
+              "startTime": "14:00",
+              "endTime": "16:30",
+              "children": [
+                {
+                  "title": "南禅寺出发",
+                  "grain": "time",
+                  "start": "2027-04-04",
+                  "startTime": "14:00",
+                  "endTime": "14:30"
+                },
+                {
+                  "title": "沿水渠步行",
+                  "grain": "time",
+                  "start": "2027-04-04",
+                  "startTime": "14:30",
+                  "endTime": "16:00",
+                  "notes": "约 2 km"
+                },
+                {
+                  "title": "银阁寺",
+                  "grain": "time",
+                  "start": "2027-04-04",
+                  "startTime": "16:00",
+                  "endTime": "16:30"
+                }
+              ]
+            },
+            {
+              "title": "鸭川夜景",
+              "grain": "time",
+              "start": "2027-04-04",
+              "startTime": "19:30"
+            }
+          ]
+        },
+        {
+          "title": "岚山",
+          "grain": "day",
+          "start": "2027-04-05"
+        },
+        {
+          "title": "奈良半日",
+          "grain": "day",
+          "start": "2027-04-06",
+          "notes": "看天气再定"
+        },
+        {
+          "title": "返程",
+          "grain": "day",
+          "start": "2027-04-07",
+          "children": [
+            {
+              "title": "航班 大阪—上海",
+              "grain": "time",
+              "start": "2027-04-07",
+              "startTime": "15:20",
+              "endTime": "17:30",
+              "notes": "航班号待确认"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

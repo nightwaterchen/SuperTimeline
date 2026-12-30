@@ -1,0 +1,15 @@
+/target/
+/rust-timeline/target/
+/rust-timeline/cargo/
+/rust-timeline/tmp/
+/data/
+/dist/
+/artifacts/
+**/workspace.json
+**/workspace.lock
+**/.env
+**/__pycache__/
+*.log
+*.pdb
+*.exe
+*.zip

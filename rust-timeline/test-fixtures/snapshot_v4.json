@@ -1,0 +1,102 @@
+{
+  "version": 4,
+  "schedules": [
+    {
+      "id": "morning-run",
+      "title": "晨跑",
+      "start": "2026-09-24T07:00:00.000",
+      "end": "2026-09-24T08:00:00.000",
+      "category": "self",
+      "notes": "",
+      "completed": false,
+      "span": "day",
+      "timePrecision": "minute",
+      "repeats": false,
+      "repeatDayScope": "allDates"
+    }
+  ],
+  "timelines": [
+    {
+      "id": "plan-games",
+      "title": "想玩的游戏",
+      "category": "rest",
+      "description": "下半年新游",
+      "tasks": [
+        {
+          "id": "t-silent",
+          "title": "SILENT HILL: Townfall",
+          "start": "2026-09-24T00:00:00.000",
+          "end": "2026-09-24T00:00:00.000",
+          "kind": "milestone",
+          "date": "2026-09-24T00:00:00.000",
+          "progress": 0.0,
+          "notes": "单机"
+        },
+        {
+          "id": "t-marathon",
+          "title": "Marathon",
+          "start": "2026-03-01T00:00:00.000",
+          "end": "2026-08-31T00:00:00.000",
+          "kind": "period",
+          "progress": 1.0,
+          "notes": "在线赛季",
+          "backgroundImage": "night.jpg"
+        },
+        {
+          "id": "",
+          "title": "没有 ID 的节点",
+          "start": "2026-11-19T20:30:00.000",
+          "end": "2026-11-19T20:30:00.000",
+          "kind": "milestone",
+          "date": "2026-11-19T20:30:00.000",
+          "progress": 0.4,
+          "notes": ""
+        },
+        {
+          "id": "t-silent",
+          "title": "重复 ID 的时间段",
+          "start": "2026-10-01T00:00:00.000",
+          "end": "2026-10-07T00:00:00.000",
+          "kind": "period",
+          "progress": 0.0,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "plan-growth",
+      "title": "五年成长计划",
+      "category": "self",
+      "description": "跨年学习与生活计划",
+      "backgroundImage": "workspace.jpg",
+      "tasks": [
+        {
+          "id": "t-course",
+          "title": "完成本科课程",
+          "start": "2026-09-01T00:00:00.000",
+          "end": "2029-06-30T00:00:00.000",
+          "kind": "period",
+          "progress": 0.35,
+          "notes": "每学期更新",
+          "backgroundImage": "books.jpg"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "title": "社会时间",
+      "category": "social",
+      "description": "",
+      "tasks": []
+    }
+  ],
+  "fixedItems": [
+    {
+      "id": "rent",
+      "name": "房租",
+      "dueDay": 1,
+      "amountFen": 280000,
+      "reminderDays": 2
+    }
+  ]
+}
