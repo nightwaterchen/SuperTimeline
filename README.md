@@ -3,7 +3,7 @@
 > 这是一个与人工智能结合的日程软件，在保留传统日历界面的基础上把事项串联在时间线上。
 > 你可以让模型为你规划一整条长期行动（观影计划、每日新闻、健身计划……），配合信息源，甚至打造自己的个人媒体工具。
 
-![超级时间线演示：差速滚动与层级展开](docs/images/timeline-demo.gif)
+<a href="docs/images/timeline-demo.gif?raw=true"><picture><source type="image/webp" srcset="docs/images/timeline-demo.webp"><img src="docs/images/timeline-demo.gif" alt="超级时间线演示：差速滚动与层级展开" width="800"></picture></a>
 
 除了规划未来，它也适合整理过去的事件——回顾并确认自己的经历，帮助模型更好地理解你，或者只是单纯地怀念。
 
